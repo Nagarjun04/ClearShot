@@ -1,0 +1,46 @@
+[server]
+address = "127.0.0.1"
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[[theme.fontFaces]]
+family = "Manrope"
+url = "app/static/manrope.woff2"
+weight = "200 800"
+
+[[theme.fontFaces]]
+family = "Instrument Serif"
+url = "app/static/instrument-serif-italic.woff2"
+weight = 400
+style = "italic"
+
+[theme]
+base = "dark"
+font = "Manrope"
+headingFont = "Manrope"
+codeFont = "monospace"
+primaryColor = "#D9F47C"
+backgroundColor = "#151613"
+secondaryBackgroundColor = "#242621"
+textColor = "#F3F1E8"
+linkColor = "#D9F47C"
+borderColor = "#424539"
+codeBackgroundColor = "#242621"
+codeTextColor = "#F3F1E8"
+dataframeBorderColor = "#424539"
+dataframeHeaderBackgroundColor = "#2B2D26"
+dataframeHeaderTextColor = "#F3F1E8"
+chartCategoricalColors = ["#D9F47C", "#83C6A5", "#E7AA7C", "#A9ADEA", "#79B4D6", "#E8C871"]
+baseFontSize = 15
+headingFontSizes = ["2.8rem", "1.7rem", "1.15rem"]
+headingFontWeights = [750, 700, 700]
+baseRadius = "0.7rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+paddingTop = "0.2rem"
+paddingBottom = "2.25rem"

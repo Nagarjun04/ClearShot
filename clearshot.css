@@ -1,0 +1,259 @@
+.st-key-cs_shell {
+    max-width: 1230px;
+    margin-inline: auto;
+    --cs-ink: #151613;
+    --cs-paper: #f3f1e8;
+    --cs-accent: #d9f47c;
+    --cs-muted: #b9bbad;
+    --cs-line: #424539;
+}
+
+.st-key-cs_top {
+    border-bottom: 1px solid var(--cs-line);
+    padding: 16px 0 14px;
+}
+
+.cs-brand {
+    align-items: center;
+    display: flex;
+    gap: 11px;
+    font-size: 1.3rem;
+    font-weight: 800;
+    letter-spacing: -.055em;
+}
+
+.cs-mark {
+    background: var(--cs-accent);
+    border-radius: 7px;
+    color: var(--cs-ink);
+    display: grid;
+    height: 31px;
+    width: 31px;
+    place-items: center;
+}
+
+.cs-mark::after {
+    content: "";
+    height: 13px;
+    width: 13px;
+    border: 1.5px solid currentColor;
+    border-radius: 50%;
+    box-shadow: inset 0 0 0 3px var(--cs-accent), inset 0 0 0 7px currentColor;
+}
+
+.st-key-cs_hero {
+    padding-block: clamp(30px, 6vh, 78px) clamp(25px, 4vh, 52px);
+}
+
+.cs-welcome h1 {
+    color: var(--cs-paper);
+    font-size: clamp(3.5rem, 6.2vw, 6.75rem);
+    font-weight: 750;
+    letter-spacing: -.065em;
+    line-height: .91;
+    margin: 0 0 24px;
+    padding: 0;
+}
+
+.cs-welcome h1 em {
+    color: var(--cs-accent);
+    display: block;
+    font: italic 400 1.26em/.84 "Instrument Serif", Georgia, serif;
+    letter-spacing: -.055em;
+}
+
+.cs-welcome .cs-kicker,
+.cs-foot,
+.cs-local {
+    color: var(--cs-muted);
+    font-size: .72rem;
+    font-weight: 750;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.cs-welcome .cs-kicker {
+    margin: 0 0 30px;
+}
+
+.cs-welcome .cs-intro {
+    color: var(--cs-muted);
+    font-size: clamp(1rem, 1.27vw, 1.18rem);
+    line-height: 1.65;
+    margin: 0 0 12px;
+    max-width: 34ch;
+}
+
+.cs-viewfinder {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-radius: 12px;
+    margin: 0;
+    aspect-ratio: 1.24;
+    background: #242621;
+    border: 1px solid var(--cs-line);
+}
+
+.cs-viewfinder img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 65% 52%;
+}
+
+.cs-viewfinder::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+    background: linear-gradient(0deg, #10110ddd, transparent 27%);
+    pointer-events: none;
+}
+
+.cs-corners {
+    position: absolute;
+    z-index: 1;
+    inset: 18px;
+    pointer-events: none;
+    opacity: .85;
+    color: var(--cs-accent);
+    background:
+        linear-gradient(currentColor, currentColor) top left / 14px 1px,
+        linear-gradient(currentColor, currentColor) top left / 1px 14px,
+        linear-gradient(currentColor, currentColor) top right / 14px 1px,
+        linear-gradient(currentColor, currentColor) top right / 1px 14px,
+        linear-gradient(currentColor, currentColor) bottom left / 14px 1px,
+        linear-gradient(currentColor, currentColor) bottom left / 1px 14px,
+        linear-gradient(currentColor, currentColor) bottom right / 14px 1px,
+        linear-gradient(currentColor, currentColor) bottom right / 1px 14px;
+    background-repeat: no-repeat;
+}
+
+.cs-viewfinder figcaption {
+    position: absolute;
+    z-index: 2;
+    bottom: 26px;
+    inset-inline: 28px;
+    font: 500 .72rem/1.3 monospace;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--cs-paper);
+    pointer-events: none;
+}
+
+.cs-foot {
+    border-top: 1px solid var(--cs-line);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 16px;
+    padding-top: 18px;
+}
+
+.cs-local::before {
+    display: inline-block;
+    background: var(--cs-accent);
+    border-radius: 50%;
+    content: "";
+    height: 7px;
+    width: 7px;
+    margin-inline-end: 8px;
+    vertical-align: 1px;
+}
+
+.st-key-cs_workspace {
+    padding-block: 22px;
+}
+
+.st-key-cs_source_card {
+    background: #1c1e18;
+}
+
+.st-key-cs_hero_actions button {
+    min-height: 48px;
+    padding-inline: 1.25rem;
+    font-weight: 800;
+}
+
+.st-key-cs_open button,
+.st-key-cs_analyze button,
+.st-key-cs_report button {
+    background-color: #d9f47c;
+    border-color: #d9f47c;
+    color: #151613;
+}
+
+.st-key-cs_open button:hover,
+.st-key-cs_analyze button:hover:not(:disabled),
+.st-key-cs_report button:hover {
+    background-color: #e7ff9f;
+    border-color: #e7ff9f;
+    color: #151613;
+}
+
+.st-key-cs_analyze button:disabled {
+    background-color: #32362a;
+    border-color: #424539;
+    color: #b9bbad;
+}
+
+.st-key-cs_shell button:not(:disabled) {
+    cursor: pointer;
+}
+
+.st-key-cs_shell button:focus-visible {
+    outline: 2px solid #f3f1e8;
+    outline-offset: 3px;
+}
+
+@media (pointer: fine) {
+    .cs-viewfinder {
+        cursor: crosshair;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+    .st-key-cs_shell button {
+        transition: transform .18s ease, background-color .18s ease, border-color .18s ease, box-shadow .18s ease;
+    }
+    .st-key-cs_hero_actions button:hover:not(:disabled),
+    .st-key-cs_analyze button:hover:not(:disabled),
+    .st-key-cs_exports button:hover:not(:disabled) {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 0 #0c0d0a;
+    }
+    .st-key-cs_hero_actions button:active:not(:disabled),
+    .st-key-cs_analyze button:active:not(:disabled),
+    .st-key-cs_exports button:active:not(:disabled) {
+        transform: translateY(1px);
+        box-shadow: none;
+    }
+    .cs-viewfinder img {
+        transition: transform .55s cubic-bezier(.18,.7,.25,1);
+    }
+    .cs-viewfinder:hover img {
+        transform: scale(1.04);
+    }
+    .cs-corners {
+        transition: inset .32s ease;
+    }
+    .cs-viewfinder:hover .cs-corners {
+        inset: 13px;
+    }
+}
+
+@media (max-width: 640px) {
+    .st-key-cs_hero {
+        padding-block: 22px;
+    }
+    .cs-welcome h1 {
+        font-size: clamp(3rem, 11vw, 4.7rem);
+    }
+    .cs-welcome .cs-kicker {
+        margin-bottom: 20px;
+    }
+    .st-key-cs_hero_actions {
+        padding-bottom: 12px;
+    }
+}

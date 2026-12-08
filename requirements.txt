@@ -1,0 +1,7 @@
+streamlit>=1.68,<2
+Pillow>=11.1,<13
+pillow-heif>=0.22,<2
+ExifRead>=3.0,<4
+pandas>=2.1,<4
+plotly>=5.24,<7
+reportlab>=4.0,<5
