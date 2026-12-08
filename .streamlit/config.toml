@@ -6,7 +6,8 @@ enableStaticServing = true
 gatherUsageStats = false
 
 [client]
-toolbarMode = "minimal"
+# Keep the public app viewer-only: no rerun, cache, deploy, or developer menu.
+toolbarMode = "viewer"
 
 [[theme.fontFaces]]
 family = "Manrope"
