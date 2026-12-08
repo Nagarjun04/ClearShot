@@ -29,8 +29,11 @@ from exports import export_csv, export_tags_csv, generate_report
 register_heif_opener()
 APP_DIR = Path(__file__).resolve().parent
 SAMPLE_PHOTO = APP_DIR / 'static' / 'coastal-study.jpg'
-EXTENSIONS = {'.jpg', '.jpeg', '.png', '.tif', '.tiff', '.heic'}
-FORMATS = {'JPEG', 'PNG', 'TIFF', 'HEIF', 'HEIC'}
+# iPhone dual-camera photos can be JPEG containers whose detected Pillow
+# format is MPO (Multi-Picture Object). They still carry normal EXIF data and
+# should be reviewed as the primary image instead of being rejected as corrupt.
+EXTENSIONS = {'.jpg', '.jpeg', '.png', '.tif', '.tiff', '.heic', '.mpo'}
+FORMATS = {'JPEG', 'MPO', 'PNG', 'TIFF', 'HEIF', 'HEIC'}
 EDITORS = ('photoshop', 'lightroom', 'instagram', 'snapseed')
 NO_EXIF = "No EXIF data found. This image may have been stripped or shot on a device that doesn't embed metadata."
 PRIVACY_DETAIL = ('Analysis runs in a local Python server, not in a cloud service. '
@@ -620,7 +623,7 @@ def welcome():
                 )
     st.html(
         '<footer class="cs-foot">'
-        '<span>JPEG / PNG / TIFF / HEIC</span>'
+        '<span>JPEG / MPO / PNG / TIFF / HEIC</span>'
         '<span class="cs-local">Files stay on this machine</span>'
         '</footer>'
     )

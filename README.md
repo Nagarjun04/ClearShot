@@ -24,7 +24,7 @@ It keeps the workflow focused: choose a photo or folder, inspect the evidence, r
 ### Image and folder review
 
 - Analyze one image or scan a complete local folder.
-- Supports JPEG, PNG, TIFF, and HEIC/HEIF inputs.
+- Supports JPEG, MPO (iPhone dual-camera), PNG, TIFF, and HEIC/HEIF inputs.
 - Orientation-corrected previews with file size and pixel dimensions.
 - Clear handling for unreadable, unsupported, or empty inputs.
 
